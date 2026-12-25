@@ -225,6 +225,8 @@ junctions on a maze with thinner lines, check the calibration and the bar height
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-line-maze-robot/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=line-maze-robot)
 - [Bill of Material (PDF)](docs/Line%20Maze%20Robot%20-%20Line%20Follower%20and%20Maze%20Solver%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Line%20Maze%20Robot%20-%20Line%20Follower%20and%20Maze%20Solver%20-%20Build%20Guide.pdf)
 
