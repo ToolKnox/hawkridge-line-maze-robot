@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="940" viewBox="0 0 1320 940" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="1320" height="940" fill="#ffffff"/>
+<rect x="500" y="110" width="230" height="660" rx="8" fill="#e3f1f6" stroke="#333" stroke-width="1.5"/>
+<text x="615.0" y="130" text-anchor="middle" font-weight="bold">ESP32-S3-DevKitC-1</text>
+<text x="508" y="169">GPIO1 LINE1</text>
+<text x="508" y="199">GPIO2 LINE2</text>
+<text x="508" y="229">GPIO4 LINE3</text>
+<text x="508" y="259">GPIO5 LINE4</text>
+<text x="508" y="289">GPIO6 LINE5</text>
+<text x="508" y="319">GPIO7 LINE6</text>
+<text x="508" y="349">GPIO8 LINE7</text>
+<text x="508" y="379">GPIO9 LINE8</text>
+<text x="508" y="409">GPIO10 VBAT</text>
+<text x="508" y="439">GPIO18 LEDON</text>
+<text x="508" y="469">GPIO21 START</text>
+<text x="508" y="499">GPIO40 MODE</text>
+<text x="508" y="529">GPIO38 RGB</text>
+<text x="722" y="169" text-anchor="end">AIN1 GPIO11</text>
+<text x="722" y="199" text-anchor="end">AIN2 GPIO12</text>
+<text x="722" y="229" text-anchor="end">PWMA GPIO13</text>
+<text x="722" y="259" text-anchor="end">STBY GPIO14</text>
+<text x="722" y="289" text-anchor="end">BIN1 GPIO15</text>
+<text x="722" y="319" text-anchor="end">BIN2 GPIO16</text>
+<text x="722" y="349" text-anchor="end">PWMB GPIO17</text>
+<text x="615.0" y="704" text-anchor="middle">5V (from diode)</text>
+<text x="615.0" y="729" text-anchor="middle">3V3 (out)</text>
+<text x="615.0" y="754" text-anchor="middle">GND</text>
+<rect x="60" y="100" width="250" height="330" rx="8" fill="#f6e1e1" stroke="#333" stroke-width="1.5"/>
+<text x="185.0" y="120" text-anchor="middle" font-weight="bold">8-channel analog sensor bar</text>
+<text x="70" y="154">OUT1 (leftmost)</text>
+<path d="M310,150 H330 V165 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="150" r="3.5" fill="#a01d1d"/><circle cx="500" cy="165" r="3.5" fill="#a01d1d"/>
+<text x="70" y="184">OUT2</text>
+<path d="M310,180 H345 V195 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="180" r="3.5" fill="#a01d1d"/><circle cx="500" cy="195" r="3.5" fill="#a01d1d"/>
+<text x="70" y="214">OUT3</text>
+<path d="M310,210 H360 V225 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="210" r="3.5" fill="#a01d1d"/><circle cx="500" cy="225" r="3.5" fill="#a01d1d"/>
+<text x="70" y="244">OUT4</text>
+<path d="M310,240 H375 V255 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="240" r="3.5" fill="#a01d1d"/><circle cx="500" cy="255" r="3.5" fill="#a01d1d"/>
+<text x="70" y="274">OUT5</text>
+<path d="M310,270 H390 V285 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="270" r="3.5" fill="#a01d1d"/><circle cx="500" cy="285" r="3.5" fill="#a01d1d"/>
+<text x="70" y="304">OUT6</text>
+<path d="M310,300 H405 V315 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="300" r="3.5" fill="#a01d1d"/><circle cx="500" cy="315" r="3.5" fill="#a01d1d"/>
+<text x="70" y="334">OUT7</text>
+<path d="M310,330 H420 V345 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="330" r="3.5" fill="#a01d1d"/><circle cx="500" cy="345" r="3.5" fill="#a01d1d"/>
+<text x="70" y="364">OUT8 (rightmost)</text>
+<path d="M310,360 H435 V375 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="360" r="3.5" fill="#a01d1d"/><circle cx="500" cy="375" r="3.5" fill="#a01d1d"/>
+<text x="70" y="394">LEDON</text>
+<path d="M310,390 H450 V435 H500" fill="none" stroke="#a01d1d" stroke-width="2.2"/>
+<circle cx="310" cy="390" r="3.5" fill="#a01d1d"/><circle cx="500" cy="435" r="3.5" fill="#a01d1d"/>
+<text x="70" y="418" font-size="12">VCC 3.3 V (bypass pins shorted), GND</text>
+<rect x="60" y="460" width="250" height="90" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="185.0" y="480" text-anchor="middle" font-weight="bold">Battery divider</text>
+<text x="70" y="500">VBAT_SW - 33k - GPIO10 - 10k - GND</text>
+<text x="70" y="522">8.4 V full gives 1.95 V at GPIO10</text>
+<path d="M310,512 H470 V405 H500" fill="none" stroke="#555555" stroke-width="2.2"/>
+<circle cx="310" cy="512" r="3.5" fill="#555555"/><circle cx="500" cy="405" r="3.5" fill="#555555"/>
+<rect x="60" y="575" width="250" height="60" rx="8" fill="#e2f4e3" stroke="#333" stroke-width="1.5"/>
+<text x="185.0" y="595" text-anchor="middle" font-weight="bold">Start button</text>
+<path d="M310,610 H455 V465 H500" fill="none" stroke="#2a7a2a" stroke-width="2.2"/>
+<circle cx="310" cy="610" r="3.5" fill="#2a7a2a"/><circle cx="500" cy="465" r="3.5" fill="#2a7a2a"/>
+<rect x="60" y="650" width="250" height="60" rx="8" fill="#fff4cc" stroke="#333" stroke-width="1.5"/>
+<text x="185.0" y="670" text-anchor="middle" font-weight="bold">Mode button</text>
+<path d="M310,685 H440 V495 H500" fill="none" stroke="#a07800" stroke-width="2.2"/>
+<circle cx="310" cy="685" r="3.5" fill="#a07800"/><circle cx="500" cy="495" r="3.5" fill="#a07800"/>
+<text x="70" y="728" font-size="12">Buttons: other contact to GND (internal pull-ups)</text>
+<rect x="900" y="110" width="260" height="330" rx="8" fill="#f3e3f0" stroke="#333" stroke-width="1.5"/>
+<text x="1030.0" y="130" text-anchor="middle" font-weight="bold">Dual motor driver (TB6612FNG)</text>
+<text x="910" y="164">AIN1</text>
+<path d="M730,165 H770 V160 H900" fill="none" stroke="#7a2a8a" stroke-width="2.2"/>
+<circle cx="730" cy="165" r="3.5" fill="#7a2a8a"/><circle cx="900" cy="160" r="3.5" fill="#7a2a8a"/>
+<text x="910" y="194">AIN2</text>
+<path d="M730,195 H785 V190 H900" fill="none" stroke="#7a2a8a" stroke-width="2.2"/>
+<circle cx="730" cy="195" r="3.5" fill="#7a2a8a"/><circle cx="900" cy="190" r="3.5" fill="#7a2a8a"/>
+<text x="910" y="224">PWMA</text>
+<path d="M730,225 H800 V220 H900" fill="none" stroke="#7a2a8a" stroke-width="2.2"/>
+<circle cx="730" cy="225" r="3.5" fill="#7a2a8a"/><circle cx="900" cy="220" r="3.5" fill="#7a2a8a"/>
+<text x="910" y="254">STBY</text>
+<path d="M730,255 H815 V250 H900" fill="none" stroke="#7a2a8a" stroke-width="2.2"/>
+<circle cx="730" cy="255" r="3.5" fill="#7a2a8a"/><circle cx="900" cy="250" r="3.5" fill="#7a2a8a"/>
+<text x="910" y="284">BIN1</text>
+<path d="M730,285 H830 V280 H900" fill="none" stroke="#7a2a8a" stroke-width="2.2"/>
+<circle cx="730" cy="285" r="3.5" fill="#7a2a8a"/><circle cx="900" cy="280" r="3.5" fill="#7a2a8a"/>
+<text x="910" y="314">BIN2</text>
+<path d="M730,315 H845 V310 H900" fill="none" stroke="#7a2a8a" stroke-width="2.2"/>
+<circle cx="730" cy="315" r="3.5" fill="#7a2a8a"/><circle cx="900" cy="310" r="3.5" fill="#7a2a8a"/>
+<text x="910" y="344">PWMB</text>
+<path d="M730,345 H860 V340 H900" fill="none" stroke="#7a2a8a" stroke-width="2.2"/>
+<circle cx="730" cy="345" r="3.5" fill="#7a2a8a"/><circle cx="900" cy="340" r="3.5" fill="#7a2a8a"/>
+<text x="1150" y="164" text-anchor="end">VM: VBAT_SW</text>
+<text x="1150" y="194" text-anchor="end">VCC: 3V3</text>
+<text x="1150" y="224" text-anchor="end">GND</text>
+<text x="1150" y="254" text-anchor="end">AO1/AO2: left motor</text>
+<text x="1150" y="284" text-anchor="end">BO1/BO2: right motor</text>
+<rect x="20" y="805" width="170" height="90" rx="8" fill="#dddddd" stroke="#333" stroke-width="1.5"/>
+<text x="105.0" y="825" text-anchor="middle" font-weight="bold">2S 7.4 V Li-ion pack</text>
+<text x="28" y="858" font-size="11">SM-2P + XH-3P leads,</text>
+<text x="28" y="874" font-size="11">never soldered to the pack</text>
+<rect x="205" y="805" width="140" height="90" rx="8" fill="#cfe0f5" stroke="#333" stroke-width="1.5"/>
+<text x="275.0" y="825" text-anchor="middle" font-weight="bold">2S BMS</text>
+<text x="213" y="858" font-size="11">B+ B- from SM-2P</text>
+<text x="213" y="874" font-size="11">BM from XH-3P middle</text>
+<text x="213" y="890" font-size="11">P- = common GND</text>
+<rect x="360" y="805" width="150" height="90" rx="8" fill="#f6d0d0" stroke="#333" stroke-width="1.5"/>
+<text x="435.0" y="825" text-anchor="middle" font-weight="bold">Rocker switch</text>
+<text x="368" y="874" font-size="11">in: BMS P+</text>
+<rect x="560" y="805" width="170" height="90" rx="8" fill="#d8eedf" stroke="#333" stroke-width="1.5"/>
+<text x="645.0" y="825" text-anchor="middle" font-weight="bold">Buck 5.0 V (MP1584EN)</text>
+<rect x="780" y="805" width="160" height="90" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="860.0" y="825" text-anchor="middle" font-weight="bold">Diode 1N5819</text>
+<path d="M190,840 H205" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M190,860 H205" stroke="#555555" stroke-width="3" fill="none"/>
+<path d="M345,850 H360" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M510,850 H560" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M730,850 H780" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M940,850 H990 V700 H730" stroke="#c00000" stroke-width="3" fill="none"/>
+<text x="996" y="720" font-size="11" fill="#c00000">to ESP32 5V</text>
+<path d="M535,850 V780 H1200 V160 H1160" stroke="#c00000" stroke-width="3" fill="none"/>
+<text x="1195" y="772" text-anchor="end" font-size="11" fill="#c00000">VBAT_SW to driver VM and to the divider top</text>
+<text x="30" y="40" font-size="20" font-weight="bold">Line maze robot - wiring</text>
+<text x="30" y="64" font-size="12">Pin map is the single source for firmware-spec.md and the build guide. All grounds meet at the ESP32 GND. No mains anywhere. Flash with the battery switch off.</text>
+</svg>

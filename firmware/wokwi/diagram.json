@@ -1,0 +1,496 @@
+{
+  "version": 1,
+  "author": "Hawkridge",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line1",
+      "top": -260,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "90"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line2",
+      "top": -220,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "90"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line3",
+      "top": -180,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "90"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line4",
+      "top": -140,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "900"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line5",
+      "top": -100,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "900"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line6",
+      "top": -60,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "90"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line7",
+      "top": -20,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "90"
+      }
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "line8",
+      "top": 20,
+      "left": -420,
+      "rotate": 0,
+      "attrs": {
+        "travelLength": "30",
+        "value": "90"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "vbat",
+      "top": 120,
+      "left": -260,
+      "attrs": {
+        "value": "534"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "start",
+      "top": 230,
+      "left": -240,
+      "attrs": {
+        "color": "green",
+        "label": "START"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "mode",
+      "top": 300,
+      "left": -240,
+      "attrs": {
+        "color": "blue",
+        "label": "MODE"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledSTBY",
+      "top": -200,
+      "left": 220,
+      "attrs": {
+        "color": "white",
+        "label": "STBY"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledPWMA",
+      "top": -150,
+      "left": 220,
+      "attrs": {
+        "color": "green",
+        "label": "PWMA"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledAIN1",
+      "top": -100,
+      "left": 220,
+      "attrs": {
+        "color": "blue",
+        "label": "AIN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledAIN2",
+      "top": -50,
+      "left": 220,
+      "attrs": {
+        "color": "red",
+        "label": "AIN2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledPWMB",
+      "top": 0,
+      "left": 220,
+      "attrs": {
+        "color": "green",
+        "label": "PWMB"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledBIN1",
+      "top": 50,
+      "left": 220,
+      "attrs": {
+        "color": "blue",
+        "label": "BIN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledBIN2",
+      "top": 100,
+      "left": 220,
+      "attrs": {
+        "color": "red",
+        "label": "BIN2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledLEDON",
+      "top": 150,
+      "left": 220,
+      "attrs": {
+        "color": "orange",
+        "label": "LEDON"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "line1:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line1:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line1:SIG",
+      "esp:1",
+      "violet",
+      []
+    ],
+    [
+      "line2:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line2:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line2:SIG",
+      "esp:2",
+      "violet",
+      []
+    ],
+    [
+      "line3:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line3:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line3:SIG",
+      "esp:4",
+      "violet",
+      []
+    ],
+    [
+      "line4:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line4:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line4:SIG",
+      "esp:5",
+      "violet",
+      []
+    ],
+    [
+      "line5:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line5:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line5:SIG",
+      "esp:6",
+      "violet",
+      []
+    ],
+    [
+      "line6:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line6:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line6:SIG",
+      "esp:7",
+      "violet",
+      []
+    ],
+    [
+      "line7:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line7:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line7:SIG",
+      "esp:8",
+      "violet",
+      []
+    ],
+    [
+      "line8:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "line8:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "line8:SIG",
+      "esp:9",
+      "violet",
+      []
+    ],
+    [
+      "vbat:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "vbat:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "vbat:SIG",
+      "esp:10",
+      "orange",
+      []
+    ],
+    [
+      "start:1.l",
+      "esp:21",
+      "green",
+      []
+    ],
+    [
+      "start:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "mode:1.l",
+      "esp:40",
+      "green",
+      []
+    ],
+    [
+      "mode:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "ledSTBY:A",
+      "esp:14",
+      "green",
+      []
+    ],
+    [
+      "ledSTBY:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledPWMA:A",
+      "esp:13",
+      "green",
+      []
+    ],
+    [
+      "ledPWMA:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledAIN1:A",
+      "esp:11",
+      "green",
+      []
+    ],
+    [
+      "ledAIN1:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledAIN2:A",
+      "esp:12",
+      "green",
+      []
+    ],
+    [
+      "ledAIN2:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledPWMB:A",
+      "esp:17",
+      "green",
+      []
+    ],
+    [
+      "ledPWMB:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledBIN1:A",
+      "esp:15",
+      "green",
+      []
+    ],
+    [
+      "ledBIN1:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledBIN2:A",
+      "esp:16",
+      "green",
+      []
+    ],
+    [
+      "ledBIN2:C",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "ledLEDON:A",
+      "esp:18",
+      "green",
+      []
+    ],
+    [
+      "ledLEDON:C",
+      "esp:GND.3",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

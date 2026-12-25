@@ -1,0 +1,70 @@
+{
+ "chassis": {
+  "stl": "out/stl/chassis.stl",
+  "step": "out/step/chassis.step",
+  "orientation": "deck top on the bed (upside down)",
+  "qty": 1,
+  "bbox": [
+   -50.0,
+   -66.0,
+   0.0,
+   50.0,
+   66.0,
+   32.4
+  ],
+  "volume_mm3": 71122.16,
+  "area_mm2": 41710.21
+ },
+ "sensor-mount": {
+  "stl": "out/stl/sensor-mount.stl",
+  "step": "out/step/sensor-mount.step",
+  "orientation": "arms and beam on the bed, legs up",
+  "qty": 1,
+  "bbox": [
+   -47.0,
+   -7.05,
+   0.0,
+   47.0,
+   7.05,
+   28.33
+  ],
+  "volume_mm3": 9193.23,
+  "area_mm2": 5273.4
+ },
+ "caster-cap": {
+  "stl": "out/stl/caster-cap.stl",
+  "step": "out/step/caster-cap.step",
+  "orientation": "lip on the bed",
+  "qty": 1,
+  "bbox": [
+   -21.5,
+   -12.0,
+   0.0,
+   21.5,
+   12.0,
+   7.5447
+  ],
+  "volume_mm3": 2434.07,
+  "area_mm2": 2509.77
+ },
+ "motor-clamp": {
+  "stl": "out/stl/motor-clamp.stl",
+  "step": "out/step/motor-clamp.step",
+  "orientation": "flat",
+  "qty": 2,
+  "bbox": [
+   -10.0,
+   -13.8,
+   0.0,
+   10.0,
+   13.8,
+   2.2
+  ],
+  "volume_mm3": 1174.45,
+  "area_mm2": 1324.12
+ },
+ "_assembly": {
+  "step": "out/step/line-maze-robot-assembly.step",
+  "parts": 46
+ }
+}

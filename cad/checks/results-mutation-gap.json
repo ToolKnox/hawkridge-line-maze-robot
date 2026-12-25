@@ -1,0 +1,487 @@
+{
+ "ok": false,
+ "mutation": "gap",
+ "stl": {
+  "chassis": {
+   "triangles": 7436,
+   "vertices": 3692,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -50.0,
+    -66.0,
+    0.0,
+    50.0,
+    66.0,
+    32.4
+   ],
+   "cad_bbox": [
+    -50.0,
+    -66.0,
+    0.0,
+    50.0,
+    66.0,
+    32.4
+   ],
+   "bbox_max_dev": 0.0,
+   "ok": true
+  },
+  "sensor-mount": {
+   "triangles": 2612,
+   "vertices": 1308,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -47.0,
+    -7.05,
+    0.0,
+    47.0,
+    7.05,
+    28.33
+   ],
+   "cad_bbox": [
+    -47.0,
+    -7.05,
+    0.0,
+    47.0,
+    7.05,
+    28.33
+   ],
+   "bbox_max_dev": 0.0,
+   "ok": true
+  },
+  "caster-cap": {
+   "triangles": 3488,
+   "vertices": 1740,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -21.5,
+    -12.0,
+    0.0,
+    21.5,
+    12.0,
+    7.5447
+   ],
+   "cad_bbox": [
+    -21.5,
+    -12.0,
+    0.0,
+    21.5,
+    12.0,
+    7.5447
+   ],
+   "bbox_max_dev": 0.0,
+   "ok": true
+  },
+  "motor-clamp": {
+   "triangles": 1028,
+   "vertices": 512,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -10.0,
+    -13.8,
+    0.0,
+    10.0,
+    13.8,
+    2.2
+   ],
+   "cad_bbox": [
+    -10.0,
+    -13.8,
+    0.0,
+    10.0,
+    13.8,
+    2.2
+   ],
+   "bbox_max_dev": 0.0,
+   "ok": true
+  }
+ },
+ "interference": [
+  {
+   "a": "chassis",
+   "b": "insert_clamp_La",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_clamp_Lb",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_clamp_Ra",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_clamp_Rb",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_tower_L",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "chassis",
+   "b": "insert_tower_R",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "insert_leg_L0",
+   "b": "sensor_mount",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "insert_leg_L1",
+   "b": "sensor_mount",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "insert_leg_R0",
+   "b": "sensor_mount",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "insert_leg_R1",
+   "b": "sensor_mount",
+   "volume_mm3": 15.0419,
+   "declared": "heat-set insert melted into its pilot hole"
+  },
+  {
+   "a": "nut_bar_spacer_L",
+   "b": "sensor_bar",
+   "volume_mm3": 10.1239,
+   "declared": null
+  },
+  {
+   "a": "nut_bar_spacer_R",
+   "b": "sensor_bar",
+   "volume_mm3": 10.1239,
+   "declared": null
+  }
+ ],
+ "screws": [
+  {
+   "screw": "clamp Ra M3x8",
+   "size": "M3x8",
+   "parts": {
+    "motor_clamp_R": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "clamp Rb M3x8",
+   "size": "M3x8",
+   "parts": {
+    "motor_clamp_R": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "sensor leg R0 M3x8",
+   "size": "M3x8",
+   "parts": {
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "sensor_mount": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "sensor leg R1 M3x8",
+   "size": "M3x8",
+   "parts": {
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "sensor_mount": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "caster cap R M3x8",
+   "size": "M3x8",
+   "parts": {
+    "caster_cap": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "sensor bar R M2x8",
+   "size": "M2x8",
+   "parts": {
+    "sensor_bar": {
+     "hole_d": 2.18,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "sensor_mount": {
+     "hole_d": 2.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "clamp La M3x8",
+   "size": "M3x8",
+   "parts": {
+    "motor_clamp_L": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "clamp Lb M3x8",
+   "size": "M3x8",
+   "parts": {
+    "motor_clamp_L": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "sensor leg L0 M3x8",
+   "size": "M3x8",
+   "parts": {
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "sensor_mount": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "sensor leg L1 M3x8",
+   "size": "M3x8",
+   "parts": {
+    "chassis": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "sensor_mount": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "caster cap L M3x8",
+   "size": "M3x8",
+   "parts": {
+    "caster_cap": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "chassis": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "screw": "sensor bar L M2x8",
+   "size": "M2x8",
+   "parts": {
+    "sensor_bar": {
+     "hole_d": 2.18,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "sensor_mount": {
+     "hole_d": 2.4,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  }
+ ],
+ "moving": {
+  "wheel_samples": 48,
+  "wheel_collisions": [],
+  "wheel_min_distance": {
+   "R": {
+    "chassis": 1.999,
+    "motor_clamp_R": 3.041,
+    "esp32": 12.725
+   },
+   "L": {
+    "chassis": 1.999,
+    "motor_clamp_L": 3.041,
+    "esp32": 15.76
+   }
+  },
+  "ball": {
+   "to_cap": 0.1661,
+   "to_tower_roof": 0.0,
+   "cavity_wall": 0.3,
+   "dropped_by_play_to_cap": 0.0,
+   "dropped_by_play_overlap_mm3": 0.0
+  }
+ },
+ "keep_outs": {
+  "dupont_row_0": [],
+  "dupont_row_1": [],
+  "end_pin_pad_R": [],
+  "end_pin_pad_L": []
+ },
+ "envelope": {
+  "footprint_x": 100.0,
+  "footprint_y": 132.0,
+  "height": 53.4,
+  "limit": 150.0,
+  "sensor_face_z": 4.0,
+  "ground_contacts": [
+   "ball",
+   "wheel_L",
+   "wheel_R"
+  ],
+  "lowest_non_contact": {
+   "part": "caster_cap",
+   "z": 2.455
+  },
+  "ok": false,
+  "bed_fit_220": {
+   "chassis": true,
+   "sensor-mount": true,
+   "caster-cap": true,
+   "motor-clamp": true
+  }
+ },
+ "estimates": {
+  "settings": "PLA 1.24 g/cm3, 1.2 mm perimeters/skins, 30% infill, 8.0 mm3/s average; volume-based, no slicer on this host",
+  "parts": {
+   "chassis": {
+    "qty": 1,
+    "solid_cm3": 71.12,
+    "est_filament_g_each": 69.9,
+    "est_print_min_each": 117
+   },
+   "sensor-mount": {
+    "qty": 1,
+    "solid_cm3": 9.19,
+    "est_filament_g_each": 8.9,
+    "est_print_min_each": 15
+   },
+   "caster-cap": {
+    "qty": 1,
+    "solid_cm3": 2.43,
+    "est_filament_g_each": 3.0,
+    "est_print_min_each": 5
+   },
+   "motor-clamp": {
+    "qty": 2,
+    "solid_cm3": 1.17,
+    "est_filament_g_each": 1.5,
+    "est_print_min_each": 2
+   }
+  },
+  "printed_g": 84.7,
+  "total_mass_g": 240.2,
+  "com_mm": [
+   -0.27,
+   -23.16,
+   28.44
+  ],
+  "support_triangle": [
+   [
+    45.5,
+    0.0
+   ],
+   [
+    -45.5,
+    0.0
+   ],
+   [
+    0.0,
+    -62.0
+   ]
+  ],
+  "com_margins_mm": [
+   23.16,
+   22.76,
+   23.19
+  ],
+  "ball_load_share": 0.374
+ },
+ "failures": [
+  "interference nut_bar_spacer_L/sensor_bar 10.1239",
+  "interference nut_bar_spacer_R/sensor_bar 10.1239",
+  "envelope"
+ ]
+}

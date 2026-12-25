@@ -1,0 +1,39 @@
+# GitHub Actions workflow for the Line Maze Robot firmware (written by Hawkridge).
+# The publish card copies this file to .github/workflows/firmware.yml in the GitHub repository; the paths below assume
+# the firmware folder sits at firmware/ and the test maze at docs/test-maze.json in the repository root.
+name: firmware
+
+on:
+  push:
+    paths: ["firmware/**", "docs/test-maze.json", ".github/workflows/firmware.yml"]
+  pull_request:
+    paths: ["firmware/**", "docs/test-maze.json", ".github/workflows/firmware.yml"]
+  workflow_dispatch:
+
+jobs:
+  host-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Host unit tests (maze simulator, shortening, classifier, PID, safe defaults, console, millis wrap)
+        run: make -C firmware/host-tests
+      - name: Same tests with AddressSanitizer and UBSan
+        run: >-
+          make -C firmware/host-tests BUILD=build-san
+          CXXFLAGS="-std=c++11 -Wall -Wextra -Werror -g -fsanitize=address,undefined -fno-sanitize-recover=all -I../line_maze"
+      - name: Mutation check (every seeded bug must fail the tests)
+        run: bash firmware/host-tests/mutate.sh "$RUNNER_TEMP/maze-mut"
+
+  build-esp32s3:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Install core (pinned)
+        run: |
+          arduino-cli config init
+          arduino-cli config add board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@3.3.13
+      - name: Compile for ESP32-S3-DevKitC-1
+        run: arduino-cli compile --fqbn esp32:esp32:esp32s3 --warnings all --output-dir firmware/build firmware/line_maze

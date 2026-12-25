@@ -1,0 +1,6 @@
+# Wokwi simulation of the line maze firmware (Wokwi for VS Code or the Wokwi CLI).
+# Build first: arduino-cli compile --fqbn esp32:esp32:esp32s3 --output-dir firmware/build firmware/line_maze
+[wokwi]
+version = 1
+firmware = '../build/line_maze.ino.merged.bin'
+elf = '../build/line_maze.ino.elf'

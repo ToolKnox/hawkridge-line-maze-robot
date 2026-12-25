@@ -1,0 +1,419 @@
+{
+ "cell_mm": 180.0,
+ "line_mm": 19.0,
+ "goal_mm": 100.0,
+ "cols": 5,
+ "rows": 4,
+ "start": [
+  2,
+  0
+ ],
+ "start_heading": "N",
+ "goal": [
+  4,
+  3
+ ],
+ "edges": [
+  [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  [
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  [
+   [
+    3,
+    1
+   ],
+   [
+    4,
+    1
+   ]
+  ],
+  [
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  [
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  [
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  [
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  [
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  [
+   [
+    3,
+    3
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  [
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  [
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ],
+  [
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ]
+ ],
+ "convention": "record only at choice nodes and dead ends; left > straight > right > back; xBy -> angle(x)+180+angle(y) mod 360 (S0 R90 B180 L270)",
+ "expected": {
+  "explore_recorded": "LSBLBLLLBSL",
+  "shortened": "SRL",
+  "explore_log": [
+   {
+    "node": [
+     2,
+     0
+    ],
+    "heading": "N",
+    "exits": "S",
+    "choice": "S",
+    "recorded": false
+   },
+   {
+    "node": [
+     2,
+     1
+    ],
+    "heading": "N",
+    "exits": "LSR",
+    "choice": "L",
+    "recorded": true
+   },
+   {
+    "node": [
+     1,
+     1
+    ],
+    "heading": "W",
+    "exits": "SR",
+    "choice": "S",
+    "recorded": true
+   },
+   {
+    "node": [
+     0,
+     1
+    ],
+    "heading": "W",
+    "exits": "R",
+    "choice": "R",
+    "recorded": false
+   },
+   {
+    "node": [
+     0,
+     2
+    ],
+    "heading": "N",
+    "exits": "S",
+    "choice": "S",
+    "recorded": false
+   },
+   {
+    "node": [
+     0,
+     3
+    ],
+    "heading": "N",
+    "exits": "",
+    "choice": "B",
+    "recorded": true
+   },
+   {
+    "node": [
+     0,
+     2
+    ],
+    "heading": "S",
+    "exits": "S",
+    "choice": "S",
+    "recorded": false
+   },
+   {
+    "node": [
+     0,
+     1
+    ],
+    "heading": "S",
+    "exits": "L",
+    "choice": "L",
+    "recorded": false
+   },
+   {
+    "node": [
+     1,
+     1
+    ],
+    "heading": "E",
+    "exits": "LS",
+    "choice": "L",
+    "recorded": true
+   },
+   {
+    "node": [
+     1,
+     2
+    ],
+    "heading": "N",
+    "exits": "",
+    "choice": "B",
+    "recorded": true
+   },
+   {
+    "node": [
+     1,
+     1
+    ],
+    "heading": "S",
+    "exits": "LR",
+    "choice": "L",
+    "recorded": true
+   },
+   {
+    "node": [
+     2,
+     1
+    ],
+    "heading": "E",
+    "exits": "LSR",
+    "choice": "L",
+    "recorded": true
+   },
+   {
+    "node": [
+     2,
+     2
+    ],
+    "heading": "N",
+    "exits": "S",
+    "choice": "S",
+    "recorded": false
+   },
+   {
+    "node": [
+     2,
+     3
+    ],
+    "heading": "N",
+    "exits": "LR",
+    "choice": "L",
+    "recorded": true
+   },
+   {
+    "node": [
+     1,
+     3
+    ],
+    "heading": "W",
+    "exits": "",
+    "choice": "B",
+    "recorded": true
+   },
+   {
+    "node": [
+     2,
+     3
+    ],
+    "heading": "E",
+    "exits": "SR",
+    "choice": "S",
+    "recorded": true
+   },
+   {
+    "node": [
+     3,
+     3
+    ],
+    "heading": "E",
+    "exits": "R",
+    "choice": "R",
+    "recorded": false
+   },
+   {
+    "node": [
+     3,
+     2
+    ],
+    "heading": "S",
+    "exits": "LS",
+    "choice": "L",
+    "recorded": true
+   },
+   {
+    "node": [
+     4,
+     2
+    ],
+    "heading": "E",
+    "exits": "L",
+    "choice": "L",
+    "recorded": false
+   }
+  ],
+  "replay_nodes": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ]
+  ]
+ }
+}

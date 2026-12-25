@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="780" viewBox="0 0 960 780" font-family="Helvetica, Arial, sans-serif" font-size="18">
+<rect width="960" height="780" fill="#ffffff"/>
+<line x1="480.0" y1="660.0" x2="480.0" y2="480.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="480.0" y1="480.0" x2="300.0" y2="480.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="300.0" y1="480.0" x2="120.0" y2="480.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="120.0" y1="480.0" x2="120.0" y2="300.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="120.0" y1="300.0" x2="120.0" y2="120.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="300.0" y1="480.0" x2="300.0" y2="300.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="480.0" y1="480.0" x2="660.0" y2="480.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="660.0" y1="480.0" x2="840.0" y2="480.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="840.0" y1="480.0" x2="840.0" y2="660.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="480.0" y1="480.0" x2="480.0" y2="300.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="480.0" y1="300.0" x2="480.0" y2="120.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="480.0" y1="120.0" x2="300.0" y2="120.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="480.0" y1="120.0" x2="660.0" y2="120.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="660.0" y1="120.0" x2="660.0" y2="300.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="660.0" y1="300.0" x2="840.0" y2="300.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="840.0" y1="300.0" x2="840.0" y2="120.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="660.0" y1="480.0" x2="660.0" y2="300.0" stroke="#111" stroke-width="19.0" stroke-linecap="square"/>
+<line x1="480.0" y1="660.0" x2="480.0" y2="750.0" stroke="#111" stroke-width="19.0"/>
+<rect x="790.0" y="70.0" width="100.0" height="100.0" fill="#111"/>
+<text x="500.0" y="741.0">START (robot heading up)</text>
+<text x="898.0" y="128.0">GOAL</text>
+<text x="20" y="34">Test maze: 5 x 4 nodes, 180 mm grid, 19 mm black tape, 100 mm goal square (not to scale).</text>
+</svg>
